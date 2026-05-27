@@ -49,7 +49,7 @@ npm run dev
 ### 3. Open the App
 Open your web browser and navigate to:
 ```http
-http://localhost:8080/ece-workspace.html
+http://localhost:8080/index.html
 ```
 
 ---
@@ -59,7 +59,7 @@ http://localhost:8080/ece-workspace.html
 ```text
 ├── node_modules/         # Local dependencies (Font Awesome & AnimeJS)
 ├── .gitignore            # Excludes node_modules from pushing to GitHub
-├── ece-workspace.html    # Core application (Single file bundle)
+├── index.html            # Core application (Single file bundle)
 ├── package.json          # Package configuration & dev server scripts
 └── README.md             # Project documentation
 ```
